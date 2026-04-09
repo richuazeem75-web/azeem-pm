@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Beautiful Website</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<nav>
+    <h2>MySite</h2>
+    <ul>
+        <li><a href="/">Home</a></li>
+        <li><a href="/get-started">Get Started</a></li>
+    </ul>
+</nav>
+
+<section class="hero">
+    <h1>Build Beautiful Websites</h1>
+    <p>Using HTML, CSS & Python</p>
+    <a href="/get-started">
+        <button>Get Started</button>
+    </a>
+</section>
+
+<section class="cards">
+    <div class="card">
+        <h3>Fast</h3>
+        <p>Lightning fast performance.</p>
+    </div>
+
+    <div class="card">
+        <h3>Responsive</h3>
+        <p>Works on all devices.</p>
+    </div>
+
+    <div class="card">
+        <h3>Modern</h3>
+        <p>Clean and modern design.</p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 MySite | Made with ❤️</p>
+</footer>
+
+</body>
+</html>
